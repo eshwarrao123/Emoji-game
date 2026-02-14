@@ -1,4 +1,3 @@
-In this project, let's build an **Emoji Game** by applying the concepts we have learned till now.
 
 
 <br/>
@@ -78,16 +77,7 @@ The app must have the following functionalities
 <summary>Implementation Files</summary>
 <br/>
 
-Use these files to complete the implementation:
 
-- `src/components/EmojiGame/index.jsx`
-- `src/components/EmojiGame/index.css`
-- `src/components/NavBar/index.jsx`
-- `src/components/NavBar/index.css`
-- `src/components/EmojiCard/index.jsx`
-- `src/components/EmojiCard/index.css`
-- `src/components/WinOrLoseCard/index.jsx`
-- `src/components/WinOrLoseCard/index.css`
 </details>
 
 ### Quick Tips
@@ -169,6 +159,3 @@ Use these files to complete the implementation:
 > ### _Things to Keep in Mind_
 >
 > - All components you implement should go in the `src/components` directory.
-> - Don't change the component folder names as those are the files being imported into the tests.
-> - **Do not remove the pre-filled code**
-> - Want to quickly review some of the concepts you’ve been learning? Take a look at the Cheat Sheets.
