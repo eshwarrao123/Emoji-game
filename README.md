@@ -27,35 +27,7 @@ PROJECT URL : https://myemojigame007.ccbp.tech/
 
 ### Completion Instructions
 
-<details>
-<summary>Functionality to be added</summary>
-<br/>
 
-The app must have the following functionalities
-
-- Initially, the _Score_ and _Total Score_ for the current game should be **0**
-- When an **Emoji** is clicked,
-
-  - If it is not the same as any of the previously clicked emojis, then the _Score_ should be incremented by one
-  - If all the emojis are clicked exactly once
-
-    - [Won Game](https://assets.ccbp.in/frontend/content/react-js/emoji-game-won-game-lg-output.png) view should be displayed
-
-  - If it is the same as any of the previously clicked emojis
-    - [Lose Game](https://assets.ccbp.in/frontend/content/react-js/emoji-game-lose-game-lg-output.png) view should be displayed
-  - If the score achieved in the current game is higher than the previous scores then the _Top Score_ should be updated accordingly
-
-- When the _Play Again_ button is clicked, then we should be able to play the game again
-  - The _Score_ value should be reset but not the _Top Score_ value
-- The `EmojiGame` component receives the `emojisList` as a prop. It consists of a list of emoji objects with the following properties in each emoji object
-
-  |    Key    | Data Type |
-  | :-------: | :-------: |
-  |    id     |  Number   |
-  | emojiName |  String   |
-  | emojiUrl  |  String   |
-
-</details>
 
 <details>
 <summary>Components Structure</summary>
@@ -73,48 +45,11 @@ The app must have the following functionalities
 
 </details>
 
-<details>
-<summary>Implementation Files</summary>
-<br/>
 
 
-</details>
 
-### Quick Tips
 
-<details>
-<summary>Click to view</summary>
-<br>
 
-- You can use the `cursor` CSS property to specify the mouse cursor to be displayed when pointing over an element
-
-  ```
-    cursor: pointer;
-  ```
-
-  <br/>
-   <img src="https://assets.ccbp.in/frontend/content/react-js/cursor-pointer-img.png" alt="cursor pointer" style="width:100px" />
-
-- You can use the below `outline` CSS property for buttons and input elements to remove the highlighting when the elements are clicked
-
-  ```
-    outline: none;
-  ```
-
-</details>
-
-### Important Note
-
-<details>
-<summary>Click to view</summary>
-
-<br/>
-
-**The following instructions are required for the tests to pass**
-
-- The emojis should have the alt as the value of the key `emojiName` from each emoji object
-
-</details>
 
 ### Resources
 
